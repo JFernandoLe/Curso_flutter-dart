@@ -41,4 +41,15 @@ const appMenuItems=<MenuItem>[
     subtitle: 'Indicadores en pantalla',
     link: '/snackbar',
     icon:Icons.taxi_alert),
+  
+  MenuItem(
+    title: 'Animated Container',
+    subtitle: 'Stateful widget animado',
+    link: '/animated',
+    icon:Icons.check_box_outlined),
+    MenuItem(
+    title: 'UI Controls + Tiles',
+    subtitle: 'Una serie de controles en Flutter',
+    link: '/ui-controls',
+    icon:Icons.car_rental_outlined),
 ];
