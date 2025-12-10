@@ -52,9 +52,14 @@ const appMenuItems=<MenuItem>[
     subtitle: 'Una serie de controles en Flutter',
     link: '/ui-controls',
     icon:Icons.car_rental_outlined),
-    MenuItem(
+  MenuItem(
     title: 'Introducción a la aplicación',
     subtitle: 'Pequeño tutorial introductorio',
     link: '/tutorial',
     icon:Icons.accessibility_rounded),
+  MenuItem(
+    title: 'InfiniteScroll y Pull',
+    subtitle: 'Listas infinitas y pull to refresh',
+    link: '/infinite_scroll',
+    icon:Icons.list_alt_rounded),
 ];
