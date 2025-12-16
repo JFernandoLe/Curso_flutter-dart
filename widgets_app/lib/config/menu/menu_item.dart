@@ -19,6 +19,12 @@ class MenuItem {
 
 const appMenuItems=<MenuItem>[
   MenuItem(
+    title: 'Counter Screen',
+    subtitle: 'Contador con Riverpod',
+    link: '/counter',
+    icon:Icons.timer_10_outlined),
+
+  MenuItem(
     title: 'Botones',
     subtitle: 'Varios botones en flutter',
     link: '/buttons',
@@ -62,4 +68,9 @@ const appMenuItems=<MenuItem>[
     subtitle: 'Listas infinitas y pull to refresh',
     link: '/infinite_scroll',
     icon:Icons.list_alt_rounded),
+    MenuItem(
+      title: 'Cambiar tema', 
+      subtitle: 'Cambiar tema de la aplicación', 
+      link: '/theme-changer', 
+      icon: Icons.color_lens_outlined)
 ];

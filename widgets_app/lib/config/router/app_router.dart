@@ -6,10 +6,16 @@ import 'package:widgets_app/presentation/screens/screens.dart';
 final appRouter = GoRouter(
   initialLocation: '/',
   routes: [
+    
     GoRoute(
       path: '/',
       name: HomeScreen.name,
       builder: (context,state)=>HomeScreen(),
+    ),
+    GoRoute(
+      path: '/counter',
+      name: CounterScreen.name,
+      builder: (context,state)=>CounterScreen(),
     ),
     GoRoute(
       path: '/buttons',
@@ -50,6 +56,11 @@ final appRouter = GoRouter(
       path: '/infinite_scroll',
       name:InfiniteScrollScreen.name,
       builder: (context,state)=>InfiniteScrollScreen(),
+    ),
+    GoRoute(
+      path: '/theme-changer',
+      name:ThemeChangerScreen.name,
+      builder: (context,state)=>ThemeChangerScreen(),
     ),
     
   ],
