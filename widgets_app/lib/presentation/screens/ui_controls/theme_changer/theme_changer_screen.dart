@@ -10,7 +10,7 @@ class ThemeChangerScreen extends ConsumerWidget{
   @override
   Widget build(BuildContext context,ref) {
 
-    final clickDarkMode=ref.watch(isDarkmodeProvider);
+    final clickDarkMode=ref.watch(themeNotifierProvider).isDarkMode;
     
 
     return Scaffold(
@@ -19,8 +19,9 @@ class ThemeChangerScreen extends ConsumerWidget{
         actions: [
           IconButton(
             onPressed: (){
-              ref.read(isDarkmodeProvider.notifier).
-              update((state)=>!state);
+              // ref.read(isDarkmodeProvider.notifier).
+              // update((state)=>!state);
+              ref.watch(themeNotifierProvider.notifier).toggleDarkMode();
             }, 
             //icon: Icon(Icons.light_mode_outlined)),
             icon: Icon(clickDarkMode?Icons.dark_mode_outlined:Icons.light_mode_outlined),
@@ -38,7 +39,7 @@ class _ThemeChangerView extends ConsumerWidget{
   @override
   Widget build(BuildContext context,ref) {
     final List<Color> colors=ref.watch(colorListProvider);
-    final selectedColor=ref.watch(selectedColorProvider);
+    final selectedColor=ref.watch(themeNotifierProvider).selectedColor;
 
     return ListView.builder(
       itemCount: colors.length,
@@ -52,7 +53,7 @@ class _ThemeChangerView extends ConsumerWidget{
           groupValue: selectedColor,
           onChanged: (int? value){
             if(value==null) return;
-            ref.read(selectedColorProvider.notifier).state=index;
+            ref.watch(themeNotifierProvider.notifier).changeColorIndex(value);
           });
       },
     );
